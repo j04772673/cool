@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.RealWorld" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0B1118</item>
+        <item name="android:statusBarColor">#0B1118</item>
+        <item name="android:navigationBarColor">#131C26</item>
+    </style>
+</resources>
